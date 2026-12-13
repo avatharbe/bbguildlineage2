@@ -1,6 +1,6 @@
 # bbGuild - Lineage 2
 
-**Current version:** 2.1.0
+**Version:** [![Latest Stable Version](https://img.shields.io/github/v/release/avatharbe/bbguildlineage2)](https://github.com/avatharbe/bbguildlineage2/releases)
 
 [![Tests](https://github.com/avatharbe/bbguildlineage2/actions/workflows/tests.yml/badge.svg)](https://github.com/avatharbe/bbguildlineage2/actions/workflows/tests.yml)
 
